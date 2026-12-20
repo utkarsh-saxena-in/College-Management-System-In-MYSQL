@@ -1045,7 +1045,7 @@ USE college_management;
 Execute:
 
 ```text
-sql/02_create_tables.sql
+sql/create_tables.sql
 ```
 
 This creates the five relational tables.
@@ -1055,7 +1055,7 @@ This creates the five relational tables.
 Execute:
 
 ```text
-sql/03_insert_sample_data.sql
+sql/insert_values_in_tables.sql
 ```
 
 This populates the database with the sample records.
@@ -1065,10 +1065,10 @@ This populates the database with the sample records.
 Execute the following files individually:
 
 ```text
-sql/level_1_basic_queries.sql
-sql/level_2_joins.sql
-sql/level_3_aggregations.sql
-sql/level_4_intermediate_queries.sql
+sql/Level_1.sql
+sql/Level_2.sql
+sql/Level_3.sql
+sql/Level_4.sql
 ```
 
 Each file contains 15 questions followed by their SQL solutions.
@@ -1145,19 +1145,21 @@ These constraints help prevent invalid records from entering the database.
 ## 📂 Repository Structure
 
 ```text
-college-management-system-sql/
+College Management System In SQL/
 │
-├── sql/
-│   ├── 01_create_database.sql
-│   ├── 02_create_tables.sql
-│   ├── 03_insert_sample_data.sql
-│   ├── level_1_basic_queries.sql
-│   ├── level_2_joins.sql
-│   ├── level_3_aggregations.sql
-│   └── level_4_intermediate_queries.sql
-│
+├── .vscode/
+├── .gitattributes
+├── .gitignore
+├── check_entry_in_tables.sql
+├── create_database.sql
+├── create_tables.sql
+├── insert_values_in_tables.sql
+├── Level_1.sql
+├── Level_2.sql
+├── Level_3.sql
+├── Level_4.sql
 ├── README.md
-└── .gitignore
+└── testing_tables.sql
 ```
 
 ---
