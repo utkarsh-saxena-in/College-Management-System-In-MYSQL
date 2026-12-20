@@ -1,3 +1,5 @@
+USE college_management;
+
 /* Level 1: Basic SQL
 Q1. Display all students.
 Q2. Find all students who belong to Dehradun.
@@ -56,4 +58,11 @@ SELECT * FROM students WHERE LOWER(student_name) LIKE 'a%';
 SELECT * FROM students WHERE LOWER(email) LIKE '%gmail%';
 
 -- ANSWER 13: --
-SELECT * FROM courses
+SELECT * FROM courses ORDER BY course_fee ASC;
+
+-- ANSWER 14: --
+SELECT * FROM courses WHERE duration_months = 3;
+
+-- ANSWER 15: --
+SELECT * FROM students ORDER BY admission_date DESC LIMIT 5;
+
