@@ -23,22 +23,22 @@ Q14. Display students who have at least one pending payment.
 Q15. Display the students, courses, instructors and enrollment statuses in one report. */
 
 
------------- ANSWERS BEGIN FROM HERE: ------------
+/*  ------------ ANSWERS BEGIN FROM HERE: ------------  */
 
 
------------- ANSWER 1: ------------
+/*  ------------ ANSWER 1: ------------  */
 SELECT students.student_name, courses.course_name
 FROM students
 JOIN enrollments ON enrollments.student_id = students.student_id
 JOIN courses ON courses.course_id = enrollments.course_id;
 
------------- ANSWERS 2: ------------
+/*  ------------ ANSWERS 2: ------------  */
 SELECT courses.course_name,instructors.instructor_name
 FROM courses
 INNER JOIN instructors
 ON courses.instructor_id = instructors.instructor_id;
 
------------- ANSWER 3: ------------
+/*  ------------ ANSWER 3: ------------  */
 SELECT students.student_name, courses.course_name, enrollments.enrollment_status
 FROM students
 INNER JOIN enrollments
@@ -50,7 +50,7 @@ ON enrollments.course_id = courses.course_id;
 -- HAD SOME PROBLEM IN THE LAST QUESTION WHICH WAS SPELLING ERROR, BUT EVENTUALLY I CAME TO KNEW ABOUT SHORT FORM IN JOINTS AS: s.student_id --
 
 
------------- ANSWER 4: ------------
+/*  ------------ ANSWER 4: ------------  */
 SELECT s.student_name, p.amount, p.payment_status, p.payment_method
 FROM students s
 LEFT JOIN enrollments e
@@ -58,20 +58,20 @@ LEFT JOIN enrollments e
 LEFT JOIN payments p
     ON e.enrollment_id = p.enrollment_id;
 
------------- ANSWER 5: ------------
+/*  ------------ ANSWER 5: ------------  */
 SELECT c.course_name, COUNT(e.enrollment_id) AS total_enrollments
 FROM courses c
 LEFT JOIN enrollments e
     ON c.course_id = e.course_id
 GROUP BY c.course_id, c.course_name;
 
------------- ANSWER 6: ------------
+/*  ------------ ANSWER 6: ------------  */
 SELECT i.instructor_name, c.course_name
 FROM instructors i
 INNER JOIN courses c
     ON c.instructor_id = i.instructor_id;
 
------------- ANSWER 7: ------------
+/*  ------------ ANSWER 7: ------------  */
 SELECT s.student_name
 FROM students s
 INNER JOIN enrollments e
@@ -80,7 +80,7 @@ INNER JOIN courses c
     ON c.course_id = e.course_id
 WHERE c.course_name = "Machine Learning";
 
------------- ANSWER 8: ------------
+/*  ------------ ANSWER 8: ------------  */
 SELECT s.student_name, p.amount
 FROM students s
 INNER JOIN enrollments e
@@ -89,21 +89,21 @@ INNER JOIN payments p
     ON p.enrollment_id = e.enrollment_id
 WHERE p.payment_status = "Successful";
 
------------- ANSWER 9: ------------
+/*  ------------ ANSWER 9: ------------  */
 SELECT s.student_name
 FROM students s
 LEFT JOIN enrollments e
     ON s.student_id = e.student_id
 WHERE e.student_id IS NULL;
 
------------- ANSWER 10: ------------
+/*  ------------ ANSWER 10: ------------  */
 SELECT c.course_name
 FROM courses c
 INNER JOIN instructors i
     ON c.instructor_id = i.instructor_id
 WHERE i.specialization = "Data Science";
 
------------- ANSWER 11: ------------
+/*  ------------ ANSWER 11: ------------  */
 SELECT p.amount, p.payment_id, p.payment_status, s.student_name, c.course_name
 FROM students s
 INNER JOIN enrollments e
@@ -113,7 +113,7 @@ INNER JOIN payments p
 INNER JOIN courses c
     ON e.course_id = c.course_id;
 
------------- ANSWER 12: ------------
+/*  ------------ ANSWER 12: ------------  */
 SELECT s.student_name, c.course_name
 FROM students s
 INNER JOIN enrollments e
@@ -122,13 +122,13 @@ INNER JOIN courses c
     ON c.course_id = e.course_id
 WHERE e.enrollment_date > '2026-02-15';
 
------------- ANSWER 13: ------------
+/*  ------------ ANSWER 13: ------------  */
 SELECT c.course_name, i.specialization
 FROM courses c
 INNER JOIN instructors i
     ON c.instructor_id = i.instructor_id;
 
------------- ANSWER 14: ------------
+/*  ------------ ANSWER 14: ------------  */
 SELECT s.student_name
 FROM students s
 INNER JOIN enrollments e
@@ -137,7 +137,7 @@ INNER JOIN payments p
     ON p.enrollment_id = e.enrollment_id
 WHERE p.payment_status = "Pending";
 
------------- ANSWER 15: ------------ 
+/*  ------------ ANSWER 15: ------------  */
 SELECT s.student_name,c.course_name,i.instructor_name,e.enrollment_status
 FROM students s
 INNER JOIN enrollments e
