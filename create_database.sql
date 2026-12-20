@@ -1,0 +1,5 @@
+/* YOU CAN USE ANY NAME FOR THE DATABASE, ITS UPTO YOU */
+
+CREATE DATABASE college_management;    /* [CREATES NEW DATABASE] */  
+
+USE college_management;      /* [USES THAT DATABASE AS THE WORKING ONE] */
