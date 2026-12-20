@@ -1,6 +1,10 @@
 USE college_management
 
-/* Level 2:- Focusing On Joints.
+/* Level 2:- 
+
+Focus: INNER JOIN, LEFT JOIN, multiple-table joins and table relationships.
+
+
 
 Q1. Display student names along with their enrolled course names.
 Q2. Display course names with their instructor names.

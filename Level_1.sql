@@ -1,6 +1,10 @@
 USE college_management;
 
-/* Level 1:- Focusing On Basic Operations.
+/* Level 1:- 
+
+Focus: SELECT, WHERE, ORDER BY, DISTINCT, LIKE, BETWEEN, IN and basic filtering.
+
+
 
 Q1. Display all students.
 Q2. Find all students who belong to Dehradun.
